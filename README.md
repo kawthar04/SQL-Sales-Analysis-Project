@@ -59,10 +59,10 @@ Contains transaction information:
 ## Project Screenshots
 
 ### Database Structure
-![Database](screenshots/database.png)
+![Database](database.png)
 
 ### JOIN Analysis
-![Join Result](screenshots/join_result.png)
+![Join Result](join_result.png)
 
 ### Revenue Analysis
-![Revenue](screenshots/revenue_analysis.png)
+![Revenue](revenue_analysis.png)
